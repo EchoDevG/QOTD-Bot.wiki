@@ -2,7 +2,11 @@
 
 ## `.SetQOTDChannel <channelID>`
 
-This sets the channel you want to receive QOTD in. Careful! There is currently no way to stop receiving QOTD, although its coming in the very near future.
+This sets the channel you want to receive QOTD in.
+
+## `.RemoveQOTDChannel <channelID>`
+
+Remove the channel you have set as your QOTD channel, so it stops receiving QOTD.
 
 ## `.force`
 
